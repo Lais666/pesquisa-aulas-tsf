@@ -8,4 +8,5 @@ Base de pesquisa e planejamento das aulas da unidade curricular **Teste de Softw
 - `aula-02/roteiro.md` · `aula-02/pesquisa/pesquisa-codex.md` — teste unitário
 - `aula-03/roteiro.md` · `aula-03/pesquisa/pesquisa-codex.md` — integração, sistema e aceitação
 - `aula-04/roteiro.md` · `aula-04/pesquisa/pesquisa-agy.md` — regressão e teste paralelo
+- `aula-05/roteiro.md` · `aula-05/pesquisa/pesquisa-agy.md` — performance, estresse e recuperação
 - `specs/01-devcode-teste-de-software.md` — referência do teste visual do DEV CODE (ferramenta do curso)

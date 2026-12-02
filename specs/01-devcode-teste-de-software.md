@@ -39,7 +39,9 @@ Fonte: código-fonte do DEV CODE (github.com/igorcacerez/devcode), arquivos
 Na gravação o DEV CODE escolhe o mais estável: id → `data-testid` → name → texto do botão/link → CSS curto.
 
 ## Execução
-- Cada etapa espera o elemento por até **10 s** (`STEP_TIMEOUT`).
+- Cada etapa espera o elemento por até **10 s** (`STEP_TIMEOUT`). Passou disso: `O locator não ficou pronto em até 10 segundos.`
+- **Verificar texto / contém / valor** esperam só o elemento ficar **visível** e leem **uma vez** (não esperam o texto mudar). Em telas lentas, use **Aguardar elemento** num elemento que só aparece no fim. **Verificar quantidade** tenta de novo por até 10 s.
+- No editor, cada etapa mostra `ok · N ms` (ou `falhou · N ms`); no relatório, a duração de cada caso e a total.
 - **Um caso por vez, em ordem**. Cada caso abre uma **aba nova**, mas todos os casos de uma execução compartilham o **mesmo contexto do navegador** (cookies/localStorage) → um caso pode depender, sem querer, do login feito por outro.
 - Falha em uma etapa **não interrompe** as próximas nem os outros casos; status por etapa: passou / falhou / pulado.
 - Na falha: mensagem em português + **captura de tela**.

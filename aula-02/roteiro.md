@@ -30,3 +30,7 @@ Slides: repositório `teste-software-aula-02`.
 | 23 | fim | Código sem teste é código que você torce para funcionar | digitar |
 
 Imagens (codex): capa, piramide, dubles, tdd.
+
+## Revisão 2026-12-02 — foco DEV CODE
+Por decisão da professora, a aula usa **só o teste visual do DEV CODE** (estilo Selenium IDE). Exemplos em pytest/Jest/Playwright/GitHub Actions foram trocados por réplicas da tela de teste do DEV CODE (`deck/devcode.css` + `deck/devcode.js`) e pelo site-alvo **Escola Nota10** (`tsf-site-pratica`). Ver `specs/01-devcode-teste-de-software.md`.
+- AAA, "Rode o caso" (bugado × v1), Verificações, Isolar (componente-media.html), Cobertura de requisitos, Localizadores e Prática viraram DEV CODE.

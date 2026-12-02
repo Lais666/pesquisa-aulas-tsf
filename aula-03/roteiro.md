@@ -30,3 +30,7 @@ Slides: repositório `teste-software-aula-03`.
 
 Imagens (codex): capa, sonda, integracao, sistema, aceitacao.
 Nota: custo do MCO omitido de propósito — a fonte oficial só dá US$ 235,9 mi para MCO + Mars Polar Lander juntos.
+
+## Revisão 2026-12-02 — foco DEV CODE
+Por decisão da professora, a aula usa **só o teste visual do DEV CODE** (estilo Selenium IDE). Exemplos em pytest/Jest/Playwright/GitHub Actions foram trocados por réplicas da tela de teste do DEV CODE (`deck/devcode.css` + `deck/devcode.js`) e pelo site-alvo **Escola Nota10** (`tsf-site-pratica`). Ver `specs/01-devcode-teste-de-software.md`.
+- Stub/driver sem código; "Integração no DEV CODE" (login → cadastro → lista, sem Abrir página); "Teste de sistema no DEV CODE" (suíte Sistema); novo slide "Do Gherkin ao DEV CODE"; Prática no DEV CODE.

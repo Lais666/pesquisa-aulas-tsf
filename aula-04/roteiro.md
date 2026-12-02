@@ -29,3 +29,7 @@ Slides: repositório `teste-software-aula-04`. Pesquisa: agy (`pesquisa/pesquisa
 | 22 | fim | O bug que já aconteceu não pode voltar | digitar |
 
 Imagens (codex): capa, conserto, esteira, paralelo.
+
+## Revisão 2026-12-02 — foco DEV CODE
+Por decisão da professora, a aula usa **só o teste visual do DEV CODE** (estilo Selenium IDE). Exemplos em pytest/Jest/Playwright/GitHub Actions foram trocados por réplicas da tela de teste do DEV CODE (`deck/devcode.css` + `deck/devcode.js`) e pelo site-alvo **Escola Nota10** (`tsf-site-pratica`). Ver `specs/01-devcode-teste-de-software.md`.
+- Simulador com URL base v1/v2/v3; "Organizando a regressão" (Smoke/Regressão, Executar caso·suíte·tudo, Pular); "Relatório" do DEV CODE no lugar do GitHub Actions; flaky com causas do DEV CODE; Selenium Grid no slide de execução paralela; independência pela sessão compartilhada; comparador antigo × novo do Escola Nota10 (6, 8, 4).

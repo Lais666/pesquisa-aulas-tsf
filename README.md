@@ -6,3 +6,4 @@ Base de pesquisa e planejamento das aulas da unidade curricular **Teste de Softw
 - `aula-01/roteiro.md` — roteiro dos slides da Aula 01
 - `aula-01/pesquisa/pesquisa-codex.md` — pesquisa com fontes e quiz
 - `aula-02/roteiro.md` · `aula-02/pesquisa/pesquisa-codex.md` — teste unitário
+- `aula-03/roteiro.md` · `aula-03/pesquisa/pesquisa-codex.md` — integração, sistema e aceitação

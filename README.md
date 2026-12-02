@@ -1,0 +1,7 @@
+# Pesquisa — Aulas de Teste de Software (TSF)
+
+Base de pesquisa e planejamento das aulas da unidade curricular **Teste de Software (45 h)**.
+
+- `specs/00-plano-10-aulas.md` — divisão do curso em 10 aulas
+- `aula-01/roteiro.md` — roteiro dos slides da Aula 01
+- `aula-01/pesquisa/pesquisa-codex.md` — pesquisa com fontes e quiz

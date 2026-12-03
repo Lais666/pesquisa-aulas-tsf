@@ -11,4 +11,5 @@ Base de pesquisa e planejamento das aulas da unidade curricular **Teste de Softw
 - `aula-05/roteiro.md` · `aula-05/pesquisa/pesquisa-agy.md` — performance, estresse e recuperação
 - `aula-06/roteiro.md` · `aula-06/pesquisa/pesquisa-agy.md` — teste de segurança
 - `aula-07/roteiro.md` · `aula-07/pesquisa/pesquisa-agy.md` — análise de risco e plano de teste
+- `aula-08/roteiro.md` · `aula-08/pesquisa/pesquisa-agy.md` — ambiente, equipe e casos de teste
 - `specs/01-devcode-teste-de-software.md` — referência do teste visual do DEV CODE (ferramenta do curso)
